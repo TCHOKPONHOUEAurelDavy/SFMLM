@@ -1,0 +1,70 @@
+# macOS and editor metadata
+.DS_Store
+**/.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Python caches and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+.venv-*/
+venv/
+env/
+
+# Environment files and local secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Downloaded model and framework caches
+.hf-cache/
+.cache/
+checkpoints/
+*.ckpt
+*.pth
+*.pt
+*.safetensors
+
+# Upstream repositories cloned locally.
+# Reference their official repositories in the project README instead.
+Fast3R/
+Lite3R/
+
+# Local Larabanga image datasets
+larabanga_mosque_sfm_dataset/
+larabanga_mosque_sfm_dataset 2/
+larabanga_mosque_sfm_dataset_2/
+
+# Generated reconstruction outputs
+reconstruction/
+outputs/
+results/
+*.npz
+*.npy
+*.ply
+*.pcd
+*.obj
+*.glb
+*.gltf
+
+# Logs and temporary files
+*.log
+tmp/
+temp/
+*.tmp
